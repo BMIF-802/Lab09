@@ -1,0 +1,42 @@
+BMIF 802 Lab 9 Dataset Descriptions
+====================================
+
+Dataset 1: compact_patient_profiles.csv
+---------------------------------------
+
+Columns:
+- patient_id: A unique identifier for each synthetic patient. Do not use this for clustering.
+- age: Patient age in years.
+- bmi: Body mass index.
+- systolic_bp: Systolic blood pressure.
+- cholesterol: Total cholesterol measurement.
+- fasting_glucose: Fasting blood glucose measurement.
+- crp: C-reactive protein, a marker related to inflammation.
+- true_group: Synthetic group label used only for evaluation after clustering.
+- true_group_name: Text description of the synthetic group label.
+
+
+Dataset 2: curved_biomarker_patterns.csv
+----------------------------------------
+
+Columns:
+- patient_id: A unique identifier for each synthetic patient. Do not use this for clustering.
+- biomarker_a: First synthetic biomarker measurement.
+- biomarker_b: Second synthetic biomarker measurement.
+- immune_score: A noisy derived score related to the two biomarkers.
+- metabolic_score: A noisy derived score related to the two biomarkers.
+- true_group: Synthetic group label used only for evaluation after clustering.
+- true_group_name: Text description of the synthetic group label.
+
+
+Dataset 3: uneven_density_patient_markers.csv
+---------------------------------------------
+
+Columns:
+- patient_id: A unique identifier for each synthetic patient. Do not use this for clustering.
+- marker_x: First synthetic patient marker.
+- marker_y: Second synthetic patient marker.
+- ldl: Synthetic LDL cholesterol-like measurement.
+- hscrp: Synthetic high-sensitivity CRP-like measurement.
+- true_group: Synthetic group label used only for evaluation after clustering. A value of -1 indicates a synthetic outlier.
+- true_group_name: Text description of the synthetic group label.
